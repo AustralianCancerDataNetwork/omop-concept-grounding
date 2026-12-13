@@ -77,9 +77,9 @@ When both `source_vocabulary` and `source_code` are present, call
 For text without a decisive code mapping:
 
 1. Call `concept_search_exact` with synonyms enabled and
-   `standard_only=false`. Pass domain or vocabulary constraints only when the
+   `standard_only=false`. Pass `domain_id` or `vocabulary_id` only when the
    input provides defensible hints.
-2. If exact search is empty or does not settle the meaning, call
+2. If exact search reports `no_match` or does not settle the meaning, call
    `concept_search_normalized` with `include_synonyms=true`,
    `standard_only=false`, and the same defensible constraints.
 3. Include existing candidate identifiers in the candidate pool, but treat them
