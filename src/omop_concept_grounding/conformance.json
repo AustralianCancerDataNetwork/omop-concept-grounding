@@ -35,7 +35,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -275,7 +275,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -407,7 +407,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -454,7 +454,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               },
@@ -689,7 +689,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -736,7 +736,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -783,7 +783,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -830,7 +830,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -877,7 +877,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -925,7 +925,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -977,7 +977,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -1024,7 +1024,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -1071,7 +1071,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -1095,7 +1095,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -1156,7 +1156,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
@@ -1203,7 +1203,7 @@
                 "confidence": 0.98,
                 "rationale": "The source code maps to this standard concept and the label agrees.",
                 "evidence": [
-                  "concept_map_to_standard(ICD10CM, E11.9) returned this target.",
+                  "concept_map_to_standard(ICD10CM, E11.9) returned this target with status ok.",
                   "concept_get confirmed name, domain, vocabulary and standard status."
                 ]
               }
