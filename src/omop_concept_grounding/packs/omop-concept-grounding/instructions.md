@@ -86,7 +86,7 @@ For text without a decisive code mapping:
    as untrusted until they have been navigated and verified.
 4. Send all plausible non-standard and unknown-standardness candidate IDs to
    `concept_navigate_to_standard` in one batch. A standard candidate may map to
-   itself; a non-standard candidate may yield zero, one, or several targets.
+   itself; a non-standard candidate may yield zero, one, or several targets. Read each item status and continue with the available evidence when a batch is partial.
 
 Additional core retrieval tools such as `concept_ground`,
 `concept_candidate_bundle`, or `concept_mapping_context` may be used when they
